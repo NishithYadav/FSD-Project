@@ -1,2 +1,2 @@
 # FSD-project
-Repo for FSD college classb
+Repo for FSD college class
